@@ -1,0 +1,6 @@
+{
+  "name": "CivicLight — Smart Streetlight Fault Reporting & Monitoring System",
+  "description": "A full-stack civic web application enabling citizens to report streetlight faults with GPS coordinates and photos while administrators monitor, prioritize, and resolve complaints with real-time analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
